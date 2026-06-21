@@ -1,0 +1,23 @@
+{
+  "name": "accounting-helper",
+  "version": "1.0.0",
+  "description": "회계팀 실무용 컴팩트 계산 보조 앱 (부가세, 원천징수, 감가상각, 이자/현가, 손익)",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "acc": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node --experimental-strip-types src/cli.ts",
+    "calc": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test src/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
